@@ -1,0 +1,9 @@
+export { BestSellersSection } from "@/sections/home/best-sellers-section";
+export { BrandStorySection } from "@/sections/home/brand-story-section";
+export { FeaturedCollectionsSection } from "@/sections/home/featured-collections-section";
+export { FeaturedProductsSection } from "@/sections/home/featured-products-section";
+export { GallerySection } from "@/sections/home/gallery-section";
+export { HeroSection } from "@/sections/home/hero-section";
+export { NewsletterSection } from "@/sections/home/newsletter-section";
+export { ReviewsSection } from "@/sections/home/reviews-section";
+export { WhyKevaroSection } from "@/sections/home/why-kevaro-section";

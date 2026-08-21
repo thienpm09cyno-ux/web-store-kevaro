@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border-color: var(--kevaro-border);
+}
+
+html {
+  min-height: 100%;
+  background: var(--kevaro-background);
+  color: var(--kevaro-foreground);
+  scroll-padding-top: 7rem;
+}
+
+body {
+  min-height: 100%;
+  background: var(--kevaro-background);
+  color: var(--kevaro-foreground);
+  font-family: var(--kevaro-font-sans);
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  background: var(--kevaro-foreground);
+  color: var(--kevaro-background);
+}
+
+@layer base {
+  a {
+    color: inherit;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.18em;
+  }
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline-color: var(--kevaro-ring);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

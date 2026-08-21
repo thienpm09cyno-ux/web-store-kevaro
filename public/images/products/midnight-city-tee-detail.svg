@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" role="img" aria-labelledby="title desc">
+  <title id="title">Midnight City Tee detail view</title>
+  <desc id="desc">Close detail of the abstract city-block artwork on charcoal jersey.</desc>
+  <rect width="1000" height="1250" fill="#202020"/><rect x="300" y="360" width="92" height="330" fill="#ededed"/><rect x="454" y="300" width="92" height="390" fill="#ededed"/><rect x="608" y="430" width="92" height="260" fill="#ededed"/><path d="M240 830h520M240 890h520" stroke="#333" stroke-width="12"/>
+</svg>

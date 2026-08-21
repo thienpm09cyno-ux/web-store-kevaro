@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Studio fabric texture composition</title>
+  <desc id="desc">Abstract folded fabric forms in black, white, and warm neutral tones.</desc>
+  <rect width="900" height="1100" fill="#f5f5ef"/><path d="M115 160h670v260H115z" fill="#111"/><path d="M115 460h670v250H115z" fill="#e0e0d8"/><path d="M115 750h670v190H115z" fill="#fff"/><path d="M180 230h540M180 535h540M180 820h540" stroke="#737373" stroke-width="2" opacity=".5"/>
+</svg>

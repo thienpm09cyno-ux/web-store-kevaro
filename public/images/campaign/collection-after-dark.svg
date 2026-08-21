@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" role="img" aria-labelledby="title desc">
+  <title id="title">After Dark collection artwork</title>
+  <desc id="desc">Dark editorial streetwear composition with high contrast apparel silhouettes.</desc>
+  <rect width="1200" height="1400" fill="#0b0b0b"/>
+  <rect x="130" y="135" width="940" height="1130" fill="#181818"/>
+  <rect x="245" y="245" width="710" height="890" fill="#0f0f0f" stroke="#3a3a3a" stroke-width="2"/>
+  <path d="M438 380h324l92 158-82 78-56-50v420H484V566l-56 50-82-78 92-158Z" fill="#ededed"/>
+  <rect x="510" y="610" width="180" height="180" fill="#111"/>
+  <text x="245" y="1210" fill="#ededed" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">AFTER DARK</text>
+</svg>

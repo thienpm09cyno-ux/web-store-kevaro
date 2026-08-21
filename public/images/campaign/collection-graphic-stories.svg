@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" role="img" aria-labelledby="title desc">
+  <title id="title">Graphic Stories collection artwork</title>
+  <desc id="desc">Editorial black and white graphic tee composition with abstract story panels.</desc>
+  <rect width="1200" height="1400" fill="#111"/>
+  <rect x="110" y="120" width="980" height="1160" fill="#f4f4f0"/>
+  <rect x="205" y="230" width="790" height="190" fill="#111"/>
+  <rect x="205" y="485" width="360" height="560" fill="#d6d6d0"/>
+  <rect x="635" y="485" width="360" height="560" fill="#222"/>
+  <circle cx="385" cy="765" r="92" fill="#111"/>
+  <path d="M740 652h150l74 256H666l74-256Z" fill="#f4f4f0"/>
+  <text x="205" y="1160" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">GRAPHIC STORIES</text>
+</svg>

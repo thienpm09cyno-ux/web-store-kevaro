@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900" role="img" aria-labelledby="title desc">
+  <title id="title">KEVARO monochrome campaign composition</title>
+  <desc id="desc">Abstract black and white fashion campaign image with layered apparel forms and editorial typography.</desc>
+  <rect width="1600" height="1900" fill="#f7f7f5"/>
+  <rect x="105" y="122" width="1390" height="1656" fill="#111"/>
+  <rect x="205" y="210" width="525" height="1290" fill="#efefec"/>
+  <rect x="810" y="238" width="480" height="1180" fill="#d9d9d4"/>
+  <path d="M360 412h224l82 148v870H278V560l82-148Z" fill="#111"/>
+  <path d="M934 390h204l74 136v792H860V526l74-136Z" fill="#fafafa"/>
+  <path d="M420 550h102v870H420z" fill="#f6f6f2" opacity=".1"/>
+  <path d="M970 530h92v772h-92z" fill="#111" opacity=".08"/>
+  <rect x="200" y="1596" width="1000" height="2" fill="#f7f7f5"/>
+  <text x="200" y="1690" fill="#f7f7f5" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="0">WEAR YOUR STORY</text>
+  <text x="204" y="1745" fill="#bdbdbd" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500" letter-spacing="0">KEVARO APPAREL / CAMPAIGN 01</text>
+</svg>

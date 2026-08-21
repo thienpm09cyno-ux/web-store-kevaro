@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" role="img" aria-labelledby="title desc">
+  <title id="title">First Run Tee detail view</title>
+  <desc id="desc">Close detail of first-edition artwork on black cotton jersey.</desc>
+  <rect width="1000" height="1250" fill="#090909"/><rect x="340" y="360" width="320" height="320" fill="#f7f7f4"/><text x="420" y="570" fill="#090909" font-family="Arial" font-size="132" font-weight="700">01</text><path d="M240 840h520M240 900h520" stroke="#222" stroke-width="12"/>
+</svg>
